@@ -3,3 +3,8 @@ First of all, I describe setup I have on my linux mint machine. I intend to make
 
 * Linux mint
 * Eclipse Luna IDE and CDT
+
+For documentation:
+* Doxygen
+* Eclox extension in Eclipse (seems to be installed by default)
+* Graphviz (for documentation graphics)
