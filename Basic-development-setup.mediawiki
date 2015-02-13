@@ -8,3 +8,8 @@ For documentation:
 * Doxygen
 * Eclox extension in Eclipse (seems to be installed by default)
 * Graphviz (for documentation graphics)
+
+
+==Development Notes==
+These are things that I have found out during development and I will refer to this list if I can not find a solution to a problem:
+* '''undefined reference''' It seems to be necessary to add all source and header files to the CMakeLists.txt file. Otherwise the linker can not find the sources and give you an 'undefined reference' error.
